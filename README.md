@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA (California Consumer Privacy Act) core for [Laravel for Go](https://go.laravel.com): personal and sensitive personal information, the 11 statutory categories of personal information, and whether a column is sold or shared, typed on each column, on top of the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine (inventory, export, anonymization, retention, audit log, consent ledger).
 
 Go port of [jeffersongoncalves/laravel-ccpa](https://github.com/jeffersongoncalves/laravel-ccpa).
